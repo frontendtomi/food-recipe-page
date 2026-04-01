@@ -1,0 +1,68 @@
+body {
+  background-color: #ededd0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.outer-div {
+  background-color: white;
+  width: 600px;
+  padding: 20px;
+  margin-left: 10px;
+  border-radius: 20px;
+}
+.omelette-img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.p-1 {
+  font-size: small;
+  color: gray;
+}
+.inner-div {
+  background-color: #f9f0f3;
+  padding: 20px;
+  width: 550px;
+  height: 120px;
+  padding-top: 2px;
+  border: 20px;
+}
+.prep {
+  color: purple;
+  margin-bottom: 2px;
+}
+.prep-2 {
+  margin: 0;
+  list-style: none;
+}
+.Ingre {
+  color: rgb(130, 30, 30);
+}
+.ingre-2 {
+  font-size:;
+  color: rgb(55, 54, 54);
+  line-height: 30px;
+}
+.nutrition {
+  padding: 12px;
+  border-bottom: 1px solid;
+  border-collapse: collapse;
+  width: 400px;
+}
+.nutrition td {
+  padding: 5px;
+  border-bottom: 1px solid black;
+}
+.Calories {
+  color: rgb(201, 41, 41);
+  font-size: 15px;
+  font-weight: bold;
+}
+ul li::marker {
+  color: brown;
+}
+ol li::marker {
+  color: brown;
+}
